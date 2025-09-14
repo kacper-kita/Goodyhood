@@ -8,14 +8,11 @@ struct FeedFeature {
     @ObservableState
     struct State: Equatable {
         var items: IdentifiedArrayOf<FeedItem> = []
-        var searchText: String = ""
     }
 
     // MARK: - Action
-    // Przywracamy konformację do `BindableAction` dla nowoczesnej obsługi searchText.
-    enum Action: ViewAction, BindableAction {
+    enum Action: ViewAction {
         case view(View)
-        case binding(BindingAction<State>)
         
         enum View {
             case onAppear
@@ -25,18 +22,13 @@ struct FeedFeature {
     }
 
     // MARK: - Reducer
-    // ZMIANA: Jawne podanie typów `State` i `Action` zamiast `ReducerOf<Self>`.
-    // To częste obejście błędu "Circular reference" w Xcode.
-    var body: some Reducer<State, Action> {
-        // Dodajemy `BindingReducer` do automatycznej obsługi bindowań.
-        BindingReducer()
-        
+    var body: some Reducer<State, Action> {        
         Reduce<State, Action> { state, action in
             switch action {
             case .view(let viewAction):
                 switch viewAction {
                 case .onAppear:
-                    // W przyszłości będzie tu trigger do ładowania danych
+                    state.items.append(contentsOf: FeedItem.mockItems)
                     return .none
 
                 case .itemTapped(let id):
@@ -48,10 +40,6 @@ struct FeedFeature {
                     print("Menu button tapped.")
                     return .none
                 }
-                
-            case .binding(\.searchText):
-                print("DUPA")
-                return .none
                 
             default: return .none
             }

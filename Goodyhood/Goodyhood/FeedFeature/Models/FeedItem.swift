@@ -26,6 +26,17 @@ extension FeedItem {
         FeedItem(id: UUID(), title: "Lokalny miód", subtitle: "Czysty, lokalny miód", imageUrl: nil),
         FeedItem(id: UUID(), title: "Ser rzemieślniczy", subtitle: "Wybór serów dla smakoszy", imageUrl: nil),
         FeedItem(id: UUID(), title: "Odzież vintage", subtitle: "Jedyne w swoim rodzaju perełki", imageUrl: nil),
-        FeedItem(id: UUID(), title: "Meble z odzysku", subtitle: "Odnowione meble", imageUrl: nil)
+        FeedItem(id: UUID(), title: "Meble z odzysku", subtitle: "Odnowione meble", imageUrl: nil),
+        FeedItem(id: UUID(), title: "Biżuteria ręcznie robiona", subtitle: "Unikalne wzory", imageUrl: nil),
+        FeedItem(id: UUID(), title: "Naturalne kosmetyki", subtitle: "Ekologiczne produkty", imageUrl: nil),
+        FeedItem(id: UUID(), title: "Obrazy lokalnych artystów", subtitle: "Piękne dzieła sztuki", imageUrl: nil),
+        FeedItem(id: UUID(), title: "Ręcznie robione świece", subtitle: "Unikalne zapachy", imageUrl: nil),
+        FeedItem(id: UUID(), title: "Wyroby z wełny", subtitle: "Ciepłe i miękkie", imageUrl: nil),
+        FeedItem(id: UUID(), title: "Ręcznie robione torby", subtitle: "Stylowe i trwałe", imageUrl: nil),
+        FeedItem(id: UUID(), title: "Lokalne przetwory", subtitle: "Smaki regionu", imageUrl: nil),
+        FeedItem(id: UUID(), title: "Książki od lokalnych autorów", subtitle: "Odkryj nowe historie", imageUrl: nil),
+        FeedItem(id: UUID(), title: "Ręcznie robione zabawki", subtitle: "Dla dzieci i dorosłych", imageUrl: nil),
+        FeedItem(id: UUID(), title: "Lokalne piwo rzemieślnicze", subtitle: "Unikalne smaki", imageUrl: nil),
+        FeedItem(id: UUID(), title: "Ręcznie robione meble", subtitle: "Unikalne projekty", imageUrl: nil)
     ]
 }

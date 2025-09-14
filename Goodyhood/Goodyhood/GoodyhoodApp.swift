@@ -6,12 +6,19 @@
 //
 
 import SwiftUI
+import ComposableArchitecture
 
 @main
 struct GoodyhoodApp: App {
+    private let store: StoreOf<MainFeature>
+    
+    init() {
+        store = Store(initialState: MainFeature.State(), reducer: { MainFeature() })
+    }
+    
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            MainView(store: store)
         }
     }
 }
